@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "nombre": "Alex",
+        "apellido": "Noh",
+        "saldo": 0,
+        "correo": "alex@gmail.com",
+        "telefono": "+502 4123-4567",
+        "direccion": "Guatemala zona 5",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 2,
+        "nombre": "Juan",
+        "apellido": "Boj",
+        "saldo": 0,
+        "correo": "juan@outlook.com",
+        "telefono": "+502 5234-5678",
+        "direccion": "Guatemala zona 5",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 3,
+        "nombre": "Banana",
+        "apellido": "Santos",
+        "saldo": 0,
+        "correo": "banana@hotmail.com",
+        "telefono": "+502 5345-6789",
+        "direccion": "Guatemala zona 5",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 4,
+        "nombre": "Angel",
+        "apellido": "Aquino",
+        "saldo": 0,
+        "correo": "angel@kinal.edu.gt",
+        "telefono": "+502 4456-7890",
+        "direccion": "Guatemala zona 5",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 5,
+        "nombre": "Angel",
+        "apellido": "Esteban",
+        "saldo": 0,
+        "correo": "angel@kinal.edu.gt",
+        "telefono": "+502 5567-8901",
+        "direccion": "Guatemala zona 5",
+        "estado": "ACTIVO"
+    }
+]

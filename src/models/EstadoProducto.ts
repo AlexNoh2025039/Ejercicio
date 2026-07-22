@@ -1,0 +1,1 @@
+export type Estado = "DISPONIBLE" | "AGOTADO" | "EN ESPERA";

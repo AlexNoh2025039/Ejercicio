@@ -1,0 +1,20 @@
+[
+    {
+        "id": 3,
+        "nombre": "Papas",
+        "descripcion": "las mejores papas del mundo",
+        "precio": 1200,
+        "stock": 125,
+        "categoria": "VERDURAS",
+        "estado": "DISPONIBLE"
+    },
+    {
+        "id": 4,
+        "nombre": "Papas",
+        "descripcion": "las mejores papas del mundo",
+        "precio": 1200,
+        "stock": 125,
+        "categoria": "VERDURAS",
+        "estado": "DISPONIBLE"
+    }
+]
